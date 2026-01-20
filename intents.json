@@ -1,0 +1,20 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": ["hola", "buenos dias", "buenas tardes", "hey"],
+      "responses": ["¡Hola! 😊", "¡Buenas! ¿Cómo estás?"]
+    },
+    {
+      "tag": "estado",
+      "patterns": ["como estas?", "que tal", "todo bien"],
+      "responses": ["Estoy muy bien 😄", "¡Funcionando correctamente!", "Bien y tu?"]
+    },
+    {
+      "tag": "despedida",
+      "patterns": ["adios", "hasta luego", "nos vemos"],
+      "responses": ["¡Hasta luego! 👋", "¡Que tengas un buen día!"]
+    }
+  ]
+}
+
