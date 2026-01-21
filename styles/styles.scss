@@ -24,16 +24,15 @@
 
 .chat {
     position: fixed;
-    bottom: -46%;
+    bottom: -35rem;
     right: 0;
     width: 35%;
-    height: 50%;
     background-color: #2c2531;
     border: 5px solid #000;
     padding: 10px auto;
 
     &.show {
-        bottom: -46%;
+        bottom: 0%;
     }
 
     &.hide {
@@ -45,6 +44,7 @@
         display: flex;
         justify-content: space-between;
         flex-wrap: nowrap;
+        height: 2rem;
 
         .chat-button {
             @include chatButtons;
@@ -61,8 +61,7 @@
 
     .chat-messages {
         background-color: #715f7e;
-        min-height: 85%;
-        max-height: 33rem;
+        height: 33rem;
         padding: 1rem 0;
         overflow-y: scroll;
         scrollbar-width: none;
@@ -93,11 +92,11 @@
         margin: 10px auto;
         justify-content: space-between;
         background-color: #715f7e;
+        height: 2rem;
 
         .text-input {
             padding: 5px;
-            height: 10%;
-            min-height: 2rem;
+            height: 2rem;
             width: 75%;
             margin: auto 1rem;
             color: #715f7e;
